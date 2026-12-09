@@ -1,0 +1,10 @@
+# Build artifacts
+server
+server.bin
+
+# Runtime tokens must never enter the build context
+token-*.json
+
+# VCS / editor noise
+.git
+.gitignore

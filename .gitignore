@@ -1,0 +1,21 @@
+# Build artifacts
+Bot/twitchbot
+Bot/server
+Bot/server.bin
+*.bin
+
+# Secrets: never commit these
+Bot/keys.go
+Bot/token-*.json
+*.keys
+*.pem
+
+# Local data
+*.db
+*.db-wal
+*.db-shm
+
+# Tooling noise
+.miagent
+.opencode
+*.log

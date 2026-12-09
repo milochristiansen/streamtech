@@ -1,0 +1,13 @@
+package main
+
+var (
+	ClientID       = ""
+	ClientSecret   = ""
+	EventSubSecret = ""
+)
+
+var (
+	CloudflareAccountID = ""
+	CloudflareAPIKey    = ""
+	DeepSeekAPIKey      = ""
+)
